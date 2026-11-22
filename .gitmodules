@@ -1,0 +1,5 @@
+[submodule "Web-Lab1"]
+	path = Web-Lab1
+	# url = https://github.com/69n1Ner/Web-Lab1
+	url = git@github.com:69n1Ner/Web-Lab1.git
+	branch = lab-1
