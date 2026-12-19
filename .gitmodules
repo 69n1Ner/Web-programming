@@ -6,3 +6,6 @@
 [submodule "Web-Lab2-Fcgi"]
 	path = Web-Lab2-Fcgi
 	url = https://github.com/69n1Ner/Web-Lab2
+[submodule "Web-Lab3-WebApp"]
+	path = Web-Lab3-WebApp
+	url = https://github.com/69n1Ner/Web-Lab3-WebApp
